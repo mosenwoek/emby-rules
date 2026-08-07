@@ -2,9 +2,15 @@
 
 DOMAIN,10520.xyz
 DOMAIN,101514.xyz
+DOMAIN,a.wedg.top
+DOMAIN,a1.handoumedia.top
+DOMAIN,as3.204cloud.com
+DOMAIN,ask.ash.yt
 DOMAIN,candytallymovie.vip
+DOMAIN,cc.coemn.com
 DOMAIN,ciallo.party
 DOMAIN,e.iemby.cn:2000
+DOMAIN,ey.lightting.net
 DOMAIN,nemby.ucloudhost.top
 DOMAIN,eb.zzm.li
 DOMAIN,emby.4348663.xyz
@@ -38,15 +44,19 @@ DOMAIN,fd1.kingemby.xyz
 DOMAIN,freestream.startspoint.com
 #
 DOMAIN,fworks-emby.webn.cc
+DOMAIN,fych.feiyue.lol
 DOMAIN,free4.28.al
 DOMAIN,gm.yezi.my
+DOMAIN,gy.meowfly.de
 DOMAIN,hao5.de
 DOMAIN,hka-emby.aliz.work
 DOMAIN,ichinosekotomi.191920.xyz
+DOMAIN,line.xmsl.org
 DOMAIN,link00.okemby.org
 DOMAIN,lite.cn2gias.uk
 DOMAIN,lite.liminalnet.com
 DOMAIN,lunarisvault.com
+DOMAIN,m.wenjian.de
 DOMAIN,mecf.mebimmer.de
 DOMAIN,media.meby.pro
 DOMAIN,meenjoy.mebimmer.de
@@ -69,6 +79,8 @@ DOMAIN,test.feiniu.lol
 DOMAIN,tufei.de
 DOMAIN,tyemby.klplay.top
 DOMAIN,us.nomaba.com
+DOMAIN,www.yuntv.de
+DOMAIN,wcf.3msky.com
 DOMAIN,xg.kongcheng666.dpdns.org
 DOMAIN,yong9.de
 
