@@ -112,3 +112,5 @@ DOMAIN-KEYWORD,emby
 DOMAIN-KEYWORD,emos
 DOMAIN-KEYWORD,ichinosekotomi
 DOMAIN-KEYWORD,chilledmelon
+#TMDB-api代理
+DOMAIN-SUFFIX,themoviedb.org
