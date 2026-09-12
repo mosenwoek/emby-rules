@@ -75,6 +75,7 @@ DOMAIN,shouer.910427.xyz
 DOMAIN,spcs.mebimmer.de
 DOMAIN,sport.mebimmer.de
 DOMAIN,speedtestemby.191920.xyz
+DOMAIN,stream.synn.cc
 DOMAIN,test.feiniu.lol
 DOMAIN,tufei.de
 DOMAIN,tyemby.klplay.top
