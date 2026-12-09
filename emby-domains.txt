@@ -53,6 +53,8 @@ DOMAIN,hka-emby.aliz.work
 DOMAIN,ichinosekotomi.191920.xyz
 DOMAIN,line.xmsl.org
 DOMAIN,link00.okemby.org
+DOMAIN,live.chapanda.sbs
+DOMAIN,live.chapanda.site
 DOMAIN,lite.cn2gias.uk
 DOMAIN,lite.liminalnet.com
 DOMAIN,lunarisvault.com
